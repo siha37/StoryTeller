@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "Count": 2,
+    "Text1": "보물!",
+    "EventType1": 1,
+    "EvnetTypeID1": 23,
+    "Text2": "7대3",
+    "EventType2": 1,
+    "EvnetTypeID2": 19,
+    "Text3": 0,
+    "EventType3": 0,
+    "EvnetTypeID3": 0,
+    "Text4": 0,
+    "EventType4": 0,
+    "EvnetTypeID4": 0
+  }
+]

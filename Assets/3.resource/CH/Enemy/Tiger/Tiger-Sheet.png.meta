@@ -1,0 +1,488 @@
+fileFormatVersion: 2
+guid: a61829d173859ca47ad5330354fc3bdb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7381613335980125341
+    second: Tiger-Sheet_0
+  - first:
+      213: -8171704256367645016
+    second: Tiger-Sheet_1
+  - first:
+      213: 166198316418125443
+    second: Tiger-Sheet_2
+  - first:
+      213: -1296559466633700519
+    second: Tiger-Sheet_3
+  - first:
+      213: 8182883047392307785
+    second: Tiger-Sheet_4
+  - first:
+      213: -8516700547238051040
+    second: Tiger-Sheet_5
+  - first:
+      213: -2575136542726301839
+    second: Tiger-Sheet_6
+  - first:
+      213: 3392056538495507739
+    second: Tiger-Sheet_7
+  - first:
+      213: -4855865738540559975
+    second: Tiger-Sheet_8
+  - first:
+      213: -6091509617040843055
+    second: Tiger-Sheet_9
+  - first:
+      213: 8197053574956661799
+    second: Tiger-Sheet_10
+  - first:
+      213: -7659512333069864174
+    second: Tiger-Sheet_11
+  - first:
+      213: 4220326042076107116
+    second: Tiger-Sheet_12
+  - first:
+      213: 6700947727423044250
+    second: Tiger-Sheet_13
+  - first:
+      213: -2979594736710709418
+    second: Tiger-Sheet_14
+  - first:
+      213: 1688910260738807362
+    second: Tiger-Sheet_15
+  - first:
+      213: -495968713146513675
+    second: Tiger-Sheet_16
+  - first:
+      213: -5565374857145432184
+    second: Tiger-Sheet_17
+  - first:
+      213: -8878262908832364683
+    second: Tiger-Sheet_18
+  - first:
+      213: -1764709493090778313
+    second: Tiger-Sheet_19
+  - first:
+      213: -6484136468302428041
+    second: Tiger-Sheet_20
+  - first:
+      213: 7364734841921560638
+    second: Tiger-Sheet_21
+  - first:
+      213: 1356778747806429940
+    second: Tiger-Sheet_22
+  - first:
+      213: 5293150609954797062
+    second: Tiger-Sheet_23
+  - first:
+      213: 3598248209574669109
+    second: Tiger-Sheet_24
+  - first:
+      213: 7194096669589489791
+    second: Tiger-Sheet_25
+  - first:
+      213: 2077830402310770087
+    second: Tiger-Sheet_26
+  - first:
+      213: 7852221025735189414
+    second: Tiger-Sheet_27
+  - first:
+      213: 5568227199654996684
+    second: Tiger-Sheet_28
+  - first:
+      213: 642155229326448470
+    second: Tiger-Sheet_29
+  - first:
+      213: 6499466880776748114
+    second: Tiger-Sheet_30
+  - first:
+      213: 2121751908704000729
+    second: Tiger-Sheet_31
+  - first:
+      213: 3103946237218943722
+    second: Tiger-Sheet_32
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tiger-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2564
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3635e97c7cd3f8990800000000000000
+      internalID: -7381613335980125341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2564
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aea8ad3646489e80800000000000000
+      internalID: -8171704256367645016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2564
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ece5cfc747e4200800000000000000
+      internalID: 166198316418125443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1928
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95bd029d802b10ee0800000000000000
+      internalID: -1296559466633700519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1928
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a626ed6c07f8170800000000000000
+      internalID: 8182883047392307785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1928
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0234087c9f99ec980800000000000000
+      internalID: -8516700547238051040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1292
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177dba245f6434cd0800000000000000
+      internalID: -2575136542726301839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1292
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1dd01b2371031f20800000000000000
+      internalID: 3392056538495507739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1292
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991dc4996df7c9cb0800000000000000
+      internalID: -4855865738540559975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 656
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de976a074c967ba0800000000000000
+      internalID: -6091509617040843055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 656
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c332cebc8c1c170800000000000000
+      internalID: 8197053574956661799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 656
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 213b5aa6d12f3b590800000000000000
+      internalID: -7659512333069864174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiger-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 1280
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61d64ecc2c919a30800000000000000
+      internalID: 4220326042076107116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

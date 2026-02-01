@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: 1a0f9be173f6d2e4b9b769dadf601e44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4267058145804761869
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_0
+  - first:
+      213: 1592334224560542169
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_1
+  - first:
+      213: 3983710176168071237
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_2
+  - first:
+      213: 4656345614831191586
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_3
+  - first:
+      213: 354644850498617347
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_4
+  - first:
+      213: 7428599725793161869
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_5
+  - first:
+      213: -4995841314042119289
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_6
+  - first:
+      213: -3372545170396214277
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_7
+  - first:
+      213: -3181786186051289378
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_8
+  - first:
+      213: 3937247602626627751
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_9
+  - first:
+      213: -2641591407577720471
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_10
+  - first:
+      213: -7401706445774632707
+    second: king_of_sea__stand_and_ch_ani_after_-Sheet_11
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2008
+        width: 344
+        height: 583
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b31a896c2a73b30800000000000000
+      internalID: 4267058145804761869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 2008
+        width: 344
+        height: 468
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d1d0aa6a8b191610800000000000000
+      internalID: 1592334224560542169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 2008
+        width: 402
+        height: 373
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5405b927c4bf84730800000000000000
+      internalID: 3983710176168071237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 2008
+        width: 412
+        height: 289
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22606739aa9ae9040800000000000000
+      internalID: 4656345614831191586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1009
+        width: 417
+        height: 303
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 300446fcc93fbe400800000000000000
+      internalID: 354644850498617347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1009
+        width: 468
+        height: 377
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d82377a9710b71760800000000000000
+      internalID: 7428599725793161869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 1009
+        width: 463
+        height: 397
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b7c424bc43baab0800000000000000
+      internalID: -4995841314042119289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2834
+        y: 1009
+        width: 536
+        height: 672
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfb039939005231d0800000000000000
+      internalID: -3372545170396214277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 9
+        width: 612
+        height: 777
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edefa25525608d3d0800000000000000
+      internalID: -3181786186051289378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 9
+        width: 703
+        height: 823
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8815b85d9e3a630800000000000000
+      internalID: 3937247602626627751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 9
+        width: 703
+        height: 827
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9691b9d4c9e275bd0800000000000000
+      internalID: -2641591407577720471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_of_sea__stand_and_ch_ani_after_-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 9
+        width: 666
+        height: 947
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df842e7143bd74990800000000000000
+      internalID: -7401706445774632707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

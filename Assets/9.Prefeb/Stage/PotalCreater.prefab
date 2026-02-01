@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &391768011979313010
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4630991321837182672}
+  - component: {fileID: 1173928428}
+  - component: {fileID: 1135291718}
+  m_Layer: 0
+  m_Name: PotalCreater
+  m_TagString: Untagged
+  m_Icon: {fileID: -964228994112308473, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4630991321837182672
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391768011979313010}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.61, y: -1.31, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1173928428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391768011979313010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65920a5f5a80ce74294fc37386144a41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PortalTypeList:
+  - portalType: 0
+  - portalType: 1
+  - portalType: 2
+  ConfirmationNUM: 
+  PortalParticle:
+  - {fileID: 178384, guid: cf9c6e3284f65394085cccc38e48f6ff, type: 3}
+  - {fileID: 149766, guid: 84860034895c1914880cbf6721b09286, type: 3}
+  - {fileID: 174076, guid: cda1dafbd8a5c4b459b1fbac5d769f5f, type: 3}
+  - {fileID: 133672, guid: aa48595a2911955448627fb66640b56f, type: 3}
+  - {fileID: 190384, guid: 0ff55568660958640940f39236246d90, type: 3}
+  - {fileID: 178384, guid: cf9c6e3284f65394085cccc38e48f6ff, type: 3}
+  PortalPoint: []
+  PointPrefeb: {fileID: 3629227884435919333, guid: 1ce10fd292c46514db5ebbd341b642e5,
+    type: 3}
+  PAwake: 1
+--- !u!70 &1135291718
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391768011979313010}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: -0.07561159}
+  m_Size: {x: 3.4908905, y: 6.5617037}
+  m_Direction: 0

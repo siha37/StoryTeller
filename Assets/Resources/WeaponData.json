@@ -1,0 +1,50 @@
+[
+  {
+    "WeaPoneNUM": 0,
+    "name": "branch",
+    "ItemCategory": 1,
+    "damge": 5,
+    "Durability": 0,
+    "SpownPercent": 0
+  },
+  {
+    "WeaPoneNUM": 1,
+    "name": "knife",
+    "ItemCategory": 1,
+    "damge": 9,
+    "Durability": 20,
+    "SpownPercent": 30
+  },
+  {
+    "WeaPoneNUM": 2,
+    "name": "ttukbaegi",
+    "ItemCategory": 1,
+    "damge": 8,
+    "Durability": 22,
+    "SpownPercent": 30
+  },
+  {
+    "WeaPoneNUM": 3,
+    "name": "bamboo",
+    "ItemCategory": 2,
+    "damge": 17,
+    "Durability": 30,
+    "SpownPercent": 20
+  },
+  {
+    "WeaPoneNUM": 4,
+    "name": "tuna",
+    "ItemCategory": 2,
+    "damge": 15,
+    "Durability": 32,
+    "SpownPercent": 20
+  },
+  {
+    "WeaPoneNUM": 5,
+    "name": "mooi",
+    "ItemCategory": 1,
+    "damge": 15,
+    "Durability": 32,
+    "SpownPercent": 20
+  }
+]

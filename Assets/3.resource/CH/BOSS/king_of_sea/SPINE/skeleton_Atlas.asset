@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: skeleton_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 9a3bbf387cabc824f8ff99b0ae82a4ff, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 9256ed4678aaa2743922f31e073ec9e8, type: 2}
+  - {fileID: 2100000, guid: ce4d1f1d052d16c4c83752479d13743c, type: 2}
+  - {fileID: 2100000, guid: 78a8f2eeb3d766f4685f405de0ee7349, type: 2}
+  - {fileID: 2100000, guid: 7c2117f3b11326c43a4243a9f8c53235, type: 2}

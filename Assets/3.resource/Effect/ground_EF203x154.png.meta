@@ -1,0 +1,620 @@
+fileFormatVersion: 2
+guid: fc503ec0b80855541aa25d4bdce71bf9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 643128419869277011
+    second: ground_EF203x154_0
+  - first:
+      213: 6462633512001902656
+    second: ground_EF203x154_1
+  - first:
+      213: -3793046289402976420
+    second: ground_EF203x154_2
+  - first:
+      213: 5217220252836320095
+    second: ground_EF203x154_3
+  - first:
+      213: -4698248621938983914
+    second: ground_EF203x154_4
+  - first:
+      213: -4692004955562384857
+    second: ground_EF203x154_5
+  - first:
+      213: -5396732094480900473
+    second: ground_EF203x154_6
+  - first:
+      213: -2419694092731791039
+    second: ground_EF203x154_7
+  - first:
+      213: 2858409071755424649
+    second: ground_EF203x154_8
+  - first:
+      213: 7488665285041295280
+    second: ground_EF203x154_9
+  - first:
+      213: 2084067603715563234
+    second: ground_EF203x154_10
+  - first:
+      213: -4131648248700199502
+    second: ground_EF203x154_11
+  - first:
+      213: -1898186950335714966
+    second: ground_EF203x154_12
+  - first:
+      213: -5802015639514732631
+    second: ground_EF203x154_13
+  - first:
+      213: 3715707245436804598
+    second: ground_EF203x154_14
+  - first:
+      213: -8449675548556321257
+    second: ground_EF203x154_15
+  - first:
+      213: -8166997111876364093
+    second: ground_EF203x154_16
+  - first:
+      213: 7906409528665365223
+    second: ground_EF203x154_17
+  - first:
+      213: -8804128286894933801
+    second: ground_EF203x154_18
+  - first:
+      213: 2099825141938720053
+    second: ground_EF203x154_19
+  - first:
+      213: -4613320006094577034
+    second: ground_EF203x154_20
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground_EF203x154_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b3443f3e9dce800800000000000000
+      internalID: 643128419869277011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_1
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048986c40f2efa950800000000000000
+      internalID: 6462633512001902656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_2
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57a5870f746c5bc0800000000000000
+      internalID: -3793046289402976420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_3
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f53584d8d2a476840800000000000000
+      internalID: 5217220252836320095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61cbbde45c77cceb0800000000000000
+      internalID: -4698248621938983914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_5
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 722e45b2a56a2eeb0800000000000000
+      internalID: -4692004955562384857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_6
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e1480d0c4fa15b0800000000000000
+      internalID: -5396732094480900473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_7
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1494c91fa058b6ed0800000000000000
+      internalID: -2419694092731791039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_8
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9837cb008eb1ba720800000000000000
+      internalID: 2858409071755424649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_9
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf8fac66651de760800000000000000
+      internalID: 7488665285041295280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_10
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee9d5791781cec10800000000000000
+      internalID: 2084067603715563234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_11
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd1c57eecf69a6c0800000000000000
+      internalID: -4131648248700199502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_12
+      rect:
+        serializedVersion: 2
+        x: 2436
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6925f3960948a5e0800000000000000
+      internalID: -1898186950335714966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_13
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7a67924891b7fa0800000000000000
+      internalID: -5802015639514732631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_14
+      rect:
+        serializedVersion: 2
+        x: 2842
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fd1b959d08d09330800000000000000
+      internalID: 3715707245436804598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_15
+      rect:
+        serializedVersion: 2
+        x: 3045
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e1ffc5bd8bcba80800000000000000
+      internalID: -8449675548556321257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_16
+      rect:
+        serializedVersion: 2
+        x: 3248
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8d7f8b56ff8ae80800000000000000
+      internalID: -8166997111876364093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_17
+      rect:
+        serializedVersion: 2
+        x: 3451
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eadcdc839539bd60800000000000000
+      internalID: 7906409528665365223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_18
+      rect:
+        serializedVersion: 2
+        x: 3654
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8b8a628f371d580800000000000000
+      internalID: -8804128286894933801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_19
+      rect:
+        serializedVersion: 2
+        x: 3857
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d01bb57d3142d10800000000000000
+      internalID: 2099825141938720053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground_EF203x154_20
+      rect:
+        serializedVersion: 2
+        x: 4060
+        y: 3
+        width: 203
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672a78995e13affb0800000000000000
+      internalID: -4613320006094577034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

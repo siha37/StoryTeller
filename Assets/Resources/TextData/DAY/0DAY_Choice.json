@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "Count": 2,
+    "Text1": "예?",
+    "EventType1": 1,
+    "EvnetTypeID1": 17,
+    "Text2": "왜",
+    "EventType2": 1,
+    "EvnetTypeID2": 17,
+    "Text3": 0,
+    "EventType3": 0,
+    "EvnetTypeID3": 0,
+    "Text4": 0,
+    "EventType4": 0,
+    "EvnetTypeID4": 0
+  }
+]

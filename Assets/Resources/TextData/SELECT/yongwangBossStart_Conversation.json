@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "RaL": 0,
+    "ch": "용왕",
+    "text": "여기까지 제발로 기어들어왔구나...토깽아.",
+    "EventType": 1,
+    "EventID": 2
+  },
+  {
+    "id": 2,
+    "RaL": 0,
+    "ch": "토끼",
+    "text": "용왕! 감히 날 속이려고 했다!",
+    "EventType": 1,
+    "EventID": 3
+  },
+  {
+    "id": 3,
+    "RaL": 0,
+    "ch": "용왕",
+    "text": "용궁의 보물을 어디다 숨겨둔 거냐?",
+    "EventType": 1,
+    "EventID": 4
+  },
+  {
+    "id": 4,
+    "RaL": 0,
+    "ch": "토끼",
+    "text": "어디다 숨겨놨냐면…",
+    "EventType": 1,
+    "EventID": 5
+  },
+  {
+    "id": 5,
+    "RaL": 0,
+    "ch": "토끼",
+    "text": "얘가 가지고 있다!",
+    "EventType": 1,
+    "EventID": 6
+  },
+  {
+    "id": 6,
+    "RaL": 1,
+    "ch": "심청",
+    "text": "야 너…",
+    "EventType": 1,
+    "EventID": 7
+  },
+  {
+    "id": 7,
+    "RaL": 0,
+    "ch": "용왕",
+    "text": "..인간이 여길 어떻게 온거지?",
+    "EventType": 1,
+    "EventID": 8
+  },
+  {
+    "id": 8,
+    "RaL": 1,
+    "ch": "용왕",
+    "text": "어쨌든 네가 보물을 훔쳐갔다는 게지?",
+    "EventType": 1,
+    "EventID": 9
+  },
+  {
+    "id": 9,
+    "RaL": 0,
+    "ch": "용왕",
+    "text": "간이나 빼먹으려던 토끼는 도망갔고, 용궁의 보물도 훔쳐갔고.. 꼴이 말이 아니군.",
+    "EventType": 1,
+    "EventID": 10
+  },
+  {
+    "id": 10,
+    "RaL": 1,
+    "ch": "용왕",
+    "text": "인간… 용궁의 보물을 내놔라!",
+    "EventType": 0,
+    "EventID": 0
+  }
+]
