@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/2.Scenes/LOGO.unity
+    guid: 44860cff8ad4d944190675500fff256c
+  - enabled: 1
+    path: Assets/2.Scenes/Start.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/2.Scenes/Primary.unity
+    guid: c92bcd7f34d83d9489d37dbe9889a61c
+  - enabled: 1
+    path: Assets/2.Scenes/StoryTellerScene/ChSelect.unity
+    guid: de82952943772e44dab819d6fd5c2b0c
+  - enabled: 1
+    path: Assets/2.Scenes/StoryTellerScene/DAY/0DAY_Morning.unity
+    guid: b3b58d03342db1b4b804ed98a5e23398
+  - enabled: 1
+    path: Assets/2.Scenes/StoryTellerScene/NIGHT/NIGHTStage.unity
+    guid: 143fb18610e79ae4a8d10ecc81cf78a2
+  - enabled: 1
+    path: Assets/2.Scenes/StoryTellerScene/SeletStageScene.unity
+    guid: 6bd9b5dbca780f94991e2be4143216b6
+  - enabled: 1
+    path: Assets/2.Scenes/TEST/SimChong.unity
+    guid: ee8ca594b33cfb2469c1bab16a3c2b62
+  - enabled: 1
+    path: Assets/2.Scenes/Setting.unity
+    guid: 0e0573d9923a0aa4280381f9f63d57d2
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Basic/SimChog_BasicScene_1.unity
+    guid: 2b5200d0686001143b0ad38aca8535a0
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Basic/SimChog_BasicScene_2.unity
+    guid: 3b655c7aaf8008040a3188a1fec124ac
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Basic/SimChog_BasicScene_3.unity
+    guid: a6bb62a43d93b3c4b80b3a1bd69fb46f
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Basic/SimChog_BasicScene_4.unity
+    guid: e8cb26b3037f1624d90a4b3df64b002c
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Basic/SimChog_BasicScene_5.unity
+    guid: afd9a5bf178d99445b87edc0225a3c85
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Nomal/SimChog_EliteNomalScene_1.unity
+    guid: 6dac3c53dac130d4192b58ffad0c7af4
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Nomal/SimChog_EliteNomalScene_4.unity
+    guid: 35764e0c7d8282b44a0a97dfdbda2aa9
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Nomal/SimChog_EliteNomalScene_2.unity
+    guid: ea9868db53b92014f89c27e348f9b269
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Nomal/SimChog_EliteNomalScene_3.unity
+    guid: 22be8ff5d809f6c4db0521220c99da41
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Nomal/SimChog_EliteNomalScene_5.unity
+    guid: a34ebdbc921fd1c4e979ad7b42bd7330
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Hard/SimChog_HardElitScene_1.unity
+    guid: 263bfc9250b21984dae6c6311ec5a10e
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Hard/SimChog_HardElitScene_4.unity
+    guid: 65c393c3ec732a1489b2b1a80cfc3608
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Hard/SimChog_HardElitScene_2.unity
+    guid: 747197441b1026b4399e66d427787960
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Hard/SimChog_HardElitScene_3.unity
+    guid: 4aeb89c4e6fbc8142bebfa90f0a80666
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Elite/Hard/SimChog_HardElitScene_5.unity
+    guid: 6e8a15bac795c4347907bac09b4e9718
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Story/SimChog_Story_1.unity
+    guid: f6bcc03bde95c804aa1f5fbfe77ce8d0
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Story/SimChog_Story_2.unity
+    guid: 4ed4f4cdc3d649f43a8134a146459184
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Story/SimChog_Story_3.unity
+    guid: d089e4ce5c6f362448313d1b6348e376
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Story/SimChog_Story_4.unity
+    guid: d2f7d358e5383b14f94295412922ae57
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/ItemMap/SimChog_Hill_1.unity
+    guid: 64c2564e89860fa4fbba8373a9593cc3
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/ItemMap/SimChog_Hill_2.unity
+    guid: b457b0acb04799248a102bc3c57a1e01
+  - enabled: 1
+    path: Assets/2.Scenes/STAGE/SIMCHOG/Boss/SimChog_Boss_1.unity
+    guid: 27fdd6fa7917f024eb0a33ae13a7041c
+  - enabled: 1
+    path: Assets/2.Scenes/StartOrEnd/StageEnd.unity
+    guid: 2e4a5f032a084964a9247a6ca8999876
+  m_configObjects: {}

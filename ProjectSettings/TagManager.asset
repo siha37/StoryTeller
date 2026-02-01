@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - UNDERGROUND
+  - DAYBOOK
+  - WEAPON
+  - ENEMY
+  - PLAYERHITBOX
+  - RUNENDPOINT
+  - HILLSHOT
+  - DonDestoryManager
+  - GLOBALLIGHT
+  - PEOPLE
+  - DOWNUNDERGROUND
+  - PlayerChild
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Outline
+  - ENEMY
+  - PLAYER
+  - ENEMYAI
+  - FLOOR
+  - Post Processing
+  - DropOBJ
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BACKGROUND
+    uniqueID: 3606542679
+    locked: 0
+  - name: BACKGROUNDOBJ
+    uniqueID: 2951074045
+    locked: 0
+  - name: BACKFRONTGROUNDOBJ
+    uniqueID: 2611878533
+    locked: 0
+  - name: UNDERGROUND
+    uniqueID: 3639672137
+    locked: 0
+  - name: FRONTGROUNDOBJ
+    uniqueID: 3881595435
+    locked: 0
+  - name: NPC
+    uniqueID: 2829341001
+    locked: 0
+  - name: ENEMY
+    uniqueID: 825839111
+    locked: 0
+  - name: PLAYER
+    uniqueID: 3868994201
+    locked: 0
+  - name: WEAPON
+    uniqueID: 3161199811
+    locked: 0
+  - name: Particle
+    uniqueID: 3549048369
+    locked: 0
+  - name: CHFRONT
+    uniqueID: 638493403
+    locked: 0
+  - name: UI
+    uniqueID: 2987098305
+    locked: 0
+  - name: NOLIGHT
+    uniqueID: 2942675833
+    locked: 0
